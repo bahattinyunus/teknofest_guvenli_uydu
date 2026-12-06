@@ -143,3 +143,7 @@ Designed & Engineered by **Bahattin Yunus Çetin**
 *Global / Remote Aerospace Command*
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
