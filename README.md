@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-guvenli-uydu-gok-kalkan`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -6,7 +10,7 @@
 
 <div align="center">
 
-![Teknofest Güvenli Uydu Banner](https://raw.githubusercontent.com/bahattinyunus/teknofest_guvenli_uydu/main/banner.png)
+![Teknofest Güvenli Uydu Banner](https://raw.githubusercontent.com/bahattinyunus/teknofest-guvenli-uydu-gok-kalkan/main/banner.png)
 
 # 🛰️ TEKNOFEST GÜVENLİ UYDU SİSTEMLERİ 🛡️
 
@@ -60,7 +64,7 @@
 ## 📁 PROJECT STRUCTURE — PROJE YAPISI
 
 ```text
-teknofest_guvenli_uydu/
+teknofest-guvenli-uydu-gok-kalkan/
 ├── src/                        # Flight Software (FSW) Katmanı
 │   ├── OBC_Main.py             # Ana Otonom Sinir Sistemi
 │   ├── Crypto_Engine.cpp       # AES-256 & HMAC Çekirdeği
