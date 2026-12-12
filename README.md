@@ -14,7 +14,7 @@
 
 # 🛰️ TEKNOFEST GÜVENLİ UYDU SİSTEMLERİ 🛡️
 
-### **[ PROJECT: SECURE_ORBIT_V1 ]**
+### **[ PROJECT: GÖK KALKAN V1 ]**
 
 **Classification:** `TOP SECRET // NOFORN`
 **Security Level:** `LEVEL 6 - HYBRID PQC ENCRYPTED`
