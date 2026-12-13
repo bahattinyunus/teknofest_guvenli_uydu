@@ -109,7 +109,7 @@ Uydudaki komponentlerin birbirleriyle olan merkezi veri bağlantıları:
 
 ---
 
-## � LIVE UPLINK SIMULATION — TELEMETRİ AKIŞI
+##  LIVE UPLINK SIMULATION — TELEMETRİ AKIŞI
 
 Aşağıdaki blok, uydudan yer istasyonuna akan şifreli ve ayrıştırılmış telemetri verisinin bir simülasyonudur:
 
@@ -134,7 +134,7 @@ Aşağıdaki blok, uydudan yer istasyonuna akan şifreli ve ayrıştırılmış 
 
 ---
 
-## � ROADMAP — YOL HARİTASI 2026
+##  ROADMAP — YOL HARİTASI 2026
 
 - [ ] **v1.3.0:** Swarm Intelligence — Çoklu uydu koordinasyonu.
 - [ ] **v1.4.0:** Post-Quantum Crypto — Kyber/Dilithium entegrasyonu.
